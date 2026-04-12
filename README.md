@@ -2,6 +2,8 @@
 
 > **"Where Intelligence Evolves into Autonomy."**
 
+Web Link: https://orbix-intelligence.netlify.app/
+
 ![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 ![AI](https://img.shields.io/badge/AI-Powered-blue?style=for-the-badge)
 ![Multi-Agent](https://img.shields.io/badge/Multi--Agent%20Systems-Enabled-purple?style=for-the-badge)
